@@ -1,12 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Funds</title>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AURELIS Capital — an overview of corporate, real estate, development and luxury asset investment strategies.">
+  <title>AURELIS CAPITAL | Investment Strategies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style_funds.css" rel="stylesheet">
 </head>
 <body>
-  <h1>About Us</h1>
-  <p>Welcome to the second page.</p>
-  <a href="index.html">Back to Home</a>
-</body>
-</html>
+  <div class="topbar"><div class="container d-flex justify-content-between"><span>INDEPENDENT CAPITAL · SELECTIVE OPPORTUNITIES</span><span>PRIVATE INVESTMENT PLATFORM <i>—</i> EUROPE</span></div></div>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="brand-symbol">A</span><span class="brand-name">AURELIS<small>CAPITAL</small></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li><li class="nav-item"><a class="nav-link" href="#strategies">Fund categories</a></li><li class="nav-item"><a class="nav-link" href="#approach">Our approach</a></li></ul>
+        <a class="btn btn-outline-gold" href="#contact">Private consultation <span>↗</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-backdrop"></div><div class="container hero-inner">
+      <div class="eyebrow"><span></span> PRIVATE CAPITAL · MULTI-ASSET STRATEGIES</div>
+      <h1>A broader view<br>of <em>investment.</em></h1>
+      <p class="hero-text">A single platform for exploring opportunities across businesses, real estate, development projects and exceptional tangible assets.</p>
+      <a class="btn btn-gold" href="#strategies">Explore fund categories <b>↘</b></a>
+    </div>
+    <div class="hero-caption container"><span>INVESTMENT PLATFORM / 01</span><span>DISCIPLINE · DIVERSIFICATION · LONG-TERM VIEW</span></div>
+  </header>
+
+  <main>
+    <section class="overview section-space" id="overview"><div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-5"><div class="eyebrow dark"><span></span> THE PLATFORM</div><h2>Different markets.<br><em>One clear perspective.</em></h2></div>
+        <div class="col-lg-6 offset-lg-1"><p class="overview-copy">We bring a range of investment disciplines together in one considered framework. Each category is designed around its own market dynamics, underlying assets and risk considerations — with a consistent focus on clarity, selectivity and long-term thinking.</p></div>
+      </div>
+      <div class="statline row g-0 mt-5"><div class="col-6 col-lg-3"><strong>01</strong><span>Corporate funds</span></div><div class="col-6 col-lg-3"><strong>02</strong><span>Real estate funds</span></div><div class="col-6 col-lg-3"><strong>03</strong><span>Development funds</span></div><div class="col-6 col-lg-3"><strong>04</strong><span>Luxury asset funds</span></div></div>
+    </div></section>
+
+    <section class="strategies section-space" id="strategies"><div class="container">
+      <div class="section-top"><div><div class="eyebrow"><span></span> INVESTMENT UNIVERSE / 04 CATEGORIES</div><h2>Explore our <em>fund categories.</em></h2></div><p>Four complementary areas of focus. Select a category to explore its investment universe.</p></div>
+      <div class="filters" role="group" aria-label="Filter fund categories">
+        <button class="filter active" data-filter="all">All categories <small>04</small></button><button class="filter" data-filter="corporate">Corporate</button><button class="filter" data-filter="realestate">Real estate</button><button class="filter" data-filter="development">Development</button><button class="filter" data-filter="assets">Luxury assets</button>
+      </div>
+      <div class="row g-4 category-grid">
+        <div class="col-lg-6 category-item" data-category="corporate"><article class="category-card">
+          <div class="category-image image-corporate"><span class="image-number">01 / CORPORATE FUNDS</span></div>
+          <div class="category-content"><div class="category-kicker">BUSINESS · PRIVATE MARKETS</div><h3>Corporate funds</h3><p>Investment strategies focused on established businesses and companies with clear growth, transformation or expansion ambitions.</p>
+            <div class="subcategories"><span>Growth capital</span><span>Private equity</span><span>Business expansion</span><span>Strategic holdings</span></div>
+            <a class="category-link" href="#contact" data-interest="Corporate funds">Enquire about this category <b>↗</b></a></div>
+        </article></div>
+        <div class="col-lg-6 category-item" data-category="realestate"><article class="category-card">
+          <div class="category-image image-realestate"><span class="image-number">02 / REAL ESTATE FUNDS</span></div>
+          <div class="category-content"><div class="category-kicker">PROPERTY · INCOME & VALUE</div><h3>Real estate funds</h3><p>Exposure to selected property markets and assets, assessed for location, quality, demand and long-term fundamentals.</p>
+            <div class="subcategories"><span>Residential</span><span>Commercial</span><span>Hospitality</span><span>Prime property</span></div>
+            <a class="category-link" href="#contact" data-interest="Real estate funds">Enquire about this category <b>↗</b></a></div>
+        </article></div>
+        <div class="col-lg-6 category-item" data-category="development"><article class="category-card">
+          <div class="category-image image-development"><span class="image-number">03 / DEVELOPMENT FUNDS</span></div>
+          <div class="category-content"><div class="category-kicker">PROJECTS · REAL ASSETS</div><h3>Development funds</h3><p>Structured participation in carefully evaluated development, regeneration and infrastructure opportunities.</p>
+            <div class="subcategories"><span>Property development</span><span>Urban regeneration</span><span>Infrastructure</span><span>Project finance</span></div>
+            <a class="category-link" href="#contact" data-interest="Development funds">Enquire about this category <b>↗</b></a></div>
+        </article></div>
+        <div class="col-lg-6 category-item" data-category="assets"><article class="category-card">
+          <div class="category-image image-assets"><span class="image-number">04 / LUXURY ASSET FUNDS</span></div>
+          <div class="category-content"><div class="category-kicker">TANGIBLE ASSETS · SPECIALIST MARKETS</div><h3>Luxury asset funds</h3><p>Asset-backed strategies involving selected high-value tangible assets and specialist luxury markets.</p>
+            <div class="subcategories"><span>Premium automobiles</span><span>Yachts & marine</span><span>Luxury real estate</span><span>Collectibles & other assets</span></div>
+            <a class="category-link" href="#contact" data-interest="Luxury asset funds">Enquire about this category <b>↗</b></a></div>
+        </article></div>
+      </div>
+      <p class="disclaimer">The categories above are illustrative descriptions of an investment platform and do not constitute an offer, solicitation or recommendation. Any fund, product or transaction is subject to its own documentation, eligibility criteria, risk factors and availability.</p>
+    </div></section>
+
+    <section class="approach section-space" id="approach"><div class="container"><div class="row g-5">
+      <div class="col-lg-5"><div class="eyebrow"><span></span> OUR APPROACH</div><h2>Clarity at every<br><em>stage.</em></h2><p class="approach-intro">A consistent framework supports the evaluation of different markets and asset classes.</p></div>
+      <div class="col-lg-6 offset-lg-1 process-list">
+        <div class="process"><span>01</span><div><h3>Understand</h3><p>Define investment objectives, time horizon and relevant constraints.</p></div></div>
+        <div class="process"><span>02</span><div><h3>Evaluate</h3><p>Assess the underlying opportunity, market context, counterparties and risks.</p></div></div>
+        <div class="process"><span>03</span><div><h3>Structure</h3><p>Establish clear terms, governance, reporting and investor eligibility.</p></div></div>
+        <div class="process"><span>04</span><div><h3>Review</h3><p>Maintain a focus on oversight, communication and periodic assessment.</p></div></div>
+      </div>
+    </div></div></section>
+
+    <section class="contact section-space" id="contact"><div class="container"><div class="row g-5">
+      <div class="col-lg-5"><div class="eyebrow"><span></span> PRIVATE ENQUIRIES</div><h2>Let's discuss<br><em>your objectives.</em></h2><p class="contact-intro">For further information about a category or to arrange an introductory conversation, please get in touch.</p><div class="contact-detail"><small>PRIVATE INVESTMENT OFFICE</small><p>Europe · By appointment</p><a href="mailto:contact@example.com">contact@example.com ↗</a></div></div>
+      <div class="col-lg-6 offset-lg-1"><form id="enquiryForm" class="enquiry-form"><div class="row g-3">
+        <div class="col-md-6"><label for="name">Name *</label><input id="name" class="form-control" required></div><div class="col-md-6"><label for="email">Email *</label><input id="email" type="email" class="form-control" required></div>
+        <div class="col-12"><label for="category">Category of interest</label><select id="category" class="form-select"><option value="">Select a category</option><option>Corporate funds</option><option>Real estate funds</option><option>Development funds</option><option>Luxury asset funds</option><option>General enquiry</option></select></div>
+        <div class="col-12"><label for="message">Message</label><textarea id="message" rows="4" class="form-control" placeholder="How can we help?"></textarea></div>
+        <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="consent" required><label class="form-check-label" for="consent">I agree to be contacted regarding this enquiry. *</label></div></div>
+        <div class="col-12"><button class="btn btn-gold" type="submit">Prepare enquiry <b>↗</b></button><p class="form-hint" id="formHint" aria-live="polite">Demo interaction only. Connect a secure form endpoint before launch.</p></div>
+      </div></form></div>
+    </div></div></section>
+  </main>
+  <footer><div class="container d-flex flex-column flex-md-row justify-content-between gap-3"><a class="navbar-brand" href="#home"><span class="brand-symbol">A</span><span class="brand-name">AURELIS<small>CAPITAL</small></span></a><p>© <span id="year"></span> AURELIS CAPITAL. All rights reserved.</p><a href="#home">Back to top ↑</a></div><div class="container legal">This website is for general information only and is not investment advice, an offer or a solicitation. Investment involves risk, including possible loss of capital.</div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="main_funds.js"></script>
+</body></html>
